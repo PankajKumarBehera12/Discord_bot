@@ -1,0 +1,8 @@
+
+load_dotenv()
+# token = os.getenv('DISCORD_TOKEN')
+# # openai_token = os.getenv('OPENAI_TOKEN')
+# hf_token = os.getenv("HF_TOKEN")
+
+# # openai_client = OpenAI(api_key=openai_token)
+# hf_client = InferenceClient(token=hf_token)
